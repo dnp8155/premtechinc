@@ -145,12 +145,12 @@ export default function FinanFormworkSection() {
             </p>
 
             {/* Quick Consultation Callout */}
-            <div className="mt-6 p-4 rounded-xl bg-white/[0.04] border border-white/10 flex flex-wrap items-center justify-between gap-3">
+            <div className="mt-6 p-4 rounded-xl bg-white/[0.04] border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <span className="text-xs text-primary font-mono font-bold uppercase">Direct Support</span>
-                <p className="text-sm font-semibold text-white">Full Tender Support &amp; PE / P.Eng. Stamped Drawings</p>
+                <span className="text-xs text-primary font-mono font-bold uppercase">USA · Canada · Mexico Inquiries</span>
+                <p className="text-sm font-semibold text-white">For Sales and rental inquiries, contact <a href="mailto:Virag@premtechinc.com" className="text-primary hover:underline">Virag@premtechinc.com</a> | <a href="tel:19428804032" className="text-primary hover:underline">1-942-880-4032</a></p>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 shrink-0">
                 <Link
                   to="/finan-formworks"
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white text-slate-900 text-xs sm:text-sm font-bold hover:bg-slate-100 transition shadow-sm"

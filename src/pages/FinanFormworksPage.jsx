@@ -152,7 +152,11 @@ export default function FinanFormworksPage() {
         accent="Vertical Access Division."
         text="Exclusive North American representation across the United States, Canada, and Mexico. Combining British-engineered high-rise and infrastructure formwork systems at competitive direct-supply pricing with local licensed PE / P.Eng. structural engineering backing."
         img="/brand/finan-site-oneleadenhall.jpg"
-        aside={{ label: "Representation", value: "US · CA · MX", sub: "British Engineering × Licensed PE/P.Eng." }}
+        aside={{ 
+          label: "Sales & Rental Inquiries (USA · Canada · Mexico)", 
+          value: "1-942-880-4032", 
+          sub: "Virag@premtechinc.com" 
+        }}
       />
 
       {/* Real Project Banner & Co-Branding Bar */}
@@ -160,13 +164,13 @@ export default function FinanFormworksPage() {
         <div className="max-w-[1440px] mx-auto px-6 sm:px-10">
           <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-5">
             
-            {/* Left Tag & Scope */}
+            {/* Left Tag & Scope with Explicit Sales & Rental Note */}
             <div className="flex flex-wrap items-center gap-3">
               <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/20 border border-primary/40 text-primary text-xs font-bold uppercase tracking-wider whitespace-nowrap">
                 Official Representation 🇺🇸 🇨🇦 🇲🇽 🇬🇧
               </span>
-              <span className="text-xs text-slate-400 font-medium">
-                High-Rise Cores · Perimeter Screens · Modular Formwork · Hoists
+              <span className="text-xs text-slate-300 font-medium">
+                For Sales &amp; Rental inquiries (USA / Canada / Mexico): Contact <a href="mailto:Virag@premtechinc.com" className="text-primary hover:underline font-bold">Virag@premtechinc.com</a> | Tel: <a href="tel:19428804032" className="text-primary hover:underline font-bold">1-942-880-4032</a>
               </span>
             </div>
 
